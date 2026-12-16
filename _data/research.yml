@@ -130,6 +130,19 @@
   comment: ""
 
 - year: "2026"
+  id: "shallowgroove"
+  title: "ShallowGroove"
+  category: project
+  summary: "ShallowGroove is an LLM-enabled, Faust-powered Digital Audio Workstation (DAW) for macOS and Windows built around the idea that everything is a plugin—including the DAW itself—with piano roll, session/arrangement views, MCP and headless CLI control, and HexBlocks hardware integration."
+  tags:
+    - HCI
+    - MUSIC
+  link:
+    label: "GitHub repository & downloads"
+    url: "https://github.com/zmk5566/shallowgroove"
+  comment: ""
+
+- year: "2026"
   title: "HexBlocks"
   category: project
   summary: "HexBlocks is an open-source software-hardware framework for on-the-fly prototyping of reconfigurable physical interfaces."
