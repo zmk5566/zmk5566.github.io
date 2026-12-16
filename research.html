@@ -17,7 +17,7 @@ nav_color: w3-yellow
 <section class="entry-list" aria-labelledby="project-list-title">
   <h2 id="project-list-title" class="section-heading w3-blue">(selected) Projects</h2>
   {% for item in project_items %}
-    <article class="entry">
+    <article class="entry"{% if item.id %} id="{{ item.id }}"{% endif %}>
       <div>
         <span class="entry-year w3-yellow">{{ item.year }}</span>
         {% if item.tags %}
