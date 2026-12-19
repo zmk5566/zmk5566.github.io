@@ -29,9 +29,18 @@ profile:
     - label: "HKUST profile"
       url: "https://cma.hkust-gz.edu.cn/research-students/kenny-ma-3/"
 
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+subsites:
+  - "https://zmk5566.github.io/Hexblocks/"
+  - "https://zmk5566.github.io/qianji/"
+  - "https://zmk5566.github.io/choose-your-own-contact-mic/"
+
 defaults:
   - scope:
       path: ""
     values:
       layout: default
-      image: /res/avatar.jpg
