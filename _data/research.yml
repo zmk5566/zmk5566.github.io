@@ -138,8 +138,8 @@
     - HCI
     - MUSIC
   link:
-    label: "GitHub repository & downloads"
-    url: "https://github.com/zmk5566/shallowgroove"
+    label: "Project page & downloads"
+    url: "/shallowgroove/"
   comment: ""
 
 - year: "2026"
@@ -153,6 +153,29 @@
   link:
     label: "Presentation site"
     url: "https://zmk5566.github.io/Hexblocks/"
+  comment: ""
+
+- year: "2026"
+  title: "CyHulu (赛葫芦)"
+  category: project
+  summary: "CyHulu (赛葫芦 / Sai-Hulu) is a reconfigurable electronic Hulusi with capacitive sensing, breath input, ESP32 Wi-Fi/OSC, and an embodied digital companion for live performance (SIGGRAPH Asia 2026 Real-Time Live!)."
+  tags:
+    - HCI
+    - MUSIC
+  link:
+    label: "Project page"
+    url: "/projects/cyhulu/"
+  comment: ""
+
+- year: "2026"
+  title: "LunarStitch"
+  category: project
+  summary: "LunarStitch is a community-oriented prototyping system for fabrication-linked soft-structure and leather authoring with interactive XPBD preview (SIGGRAPH Asia 2026 Posters)."
+  tags:
+    - HCI
+  link:
+    label: "Project page"
+    url: "/projects/lunarstitch/"
   comment: ""
 
 - year: "2023"
@@ -173,6 +196,9 @@
     - year: "2024"
       title: "Locality and digital musical instruments design: a user study"
       url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gLL_wO4AAAAJ&citation_for_view=gLL_wO4AAAAJ:qjMakFHDy7sC"
+  link:
+    label: "Project page"
+    url: "/projects/zhunao/"
   comment: ""
 
 - year: "2019-2021"
