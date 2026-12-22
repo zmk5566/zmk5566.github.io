@@ -17,4 +17,14 @@ layout: null
       </url>
     {% endif %}
   {% endfor %}
+  {% for project in site.projects %}
+    <url>
+      <loc>{{ project.url | absolute_url }}</loc>
+    </url>
+  {% endfor %}
+  {% for subsite_url in site.subsites %}
+    <url>
+      <loc>{{ subsite_url }}</loc>
+    </url>
+  {% endfor %}
 </urlset>

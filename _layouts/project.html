@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+<header class="page-header {{ page.header_color | default: 'w3-blue' }}">
+  <p class="eyebrow">{{ page.year }} · {{ page.project_type | default: "Project" }}</p>
+  <h1>{{ page.project_name | default: page.title }}</h1>
+  {% if page.tagline %}
+    <p><strong>{{ page.tagline }}</strong></p>
+  {% endif %}
+  {% if page.tags %}
+    <div class="entry-tags" aria-label="Project tags">
+      {% for tag in page.tags %}
+        <span class="entry-tag entry-tag--{{ tag | downcase }}">{{ tag }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+  {% if page.links %}
+    <div class="quick-links" aria-label="Project links" style="margin-top: 1rem;">
+      {% for link in page.links %}
+        <a href="{{ link.url }}" rel="noopener">{{ link.label }}</a>
+      {% endfor %}
+    </div>
+  {% endif %}
+</header>
+
+{% if page.hero_image %}
+<section class="intro-note w3-white">
+  <img src="{{ page.hero_image }}" alt="{{ page.hero_alt | default: page.title }}" style="width: 100%; border: 2px solid var(--line);">
+</section>
+{% endif %}
+
+<article class="intro-note w3-white">
+  {{ content }}
+</article>
+
+<section class="intro-note w3-pale-yellow">
+  <p>
+    Created by <a href="{{ '/' | relative_url }}">Zhengyang Kenny Ma (<code>zmk5566</code>)</a> at HKUST.
+    See all <a href="{{ '/research.html' | relative_url }}">Publications &amp; Projects</a> or visit
+    <a href="https://github.com/zmk5566" rel="me noopener">GitHub (@zmk5566)</a>.
+  </p>
+</section>

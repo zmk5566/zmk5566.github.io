@@ -11,7 +11,11 @@
 {%- assign person_id = home_url | append: "#person" -%}
 {%- assign website_id = home_url | append: "#website" -%}
 {%- assign webpage_id = canonical_url | append: "#webpage" -%}
-{%- assign meta_image = page.image | default: "/res/avatar.jpg" | absolute_url -%}
+{%- if page.image contains "://" -%}
+  {%- assign meta_image = page.image -%}
+{%- else -%}
+  {%- assign meta_image = page.image | default: "/res/avatar.jpg" | absolute_url -%}
+{%- endif -%}
 {%- assign person_image = "/res/avatar.jpg" | absolute_url -%}
 {%- assign meta_image_alt = page.image_alt | default: "Portrait of Zhengyang Kenny Ma" -%}
 {%- assign profile_urls = site.profile.links | map: "url" -%}
@@ -110,7 +114,26 @@
         "publisher": {
           "@id": {{ person_id | jsonify }}
         }
-      }
+      }{% if page.schema_type %},
+      {
+        "@type": {{ page.schema_type | jsonify }},
+        "@id": {{ canonical_url | append: "#project" | jsonify }},
+        "name": {{ page.project_name | default: page.title | jsonify }},
+        "url": {{ canonical_url | jsonify }},
+        "description": {{ meta_description | jsonify }},
+        "image": {{ meta_image | jsonify }},
+        "author": {
+          "@id": {{ person_id | jsonify }}
+        },
+        "creator": {
+          "@id": {{ person_id | jsonify }}
+        }{% if page.application_category %},
+        "applicationCategory": {{ page.application_category | jsonify }}{% endif %}{% if page.operating_system %},
+        "operatingSystem": {{ page.operating_system | jsonify }}{% endif %}{% if page.code_repo %},
+        "codeRepository": {{ page.code_repo | jsonify }}{% endif %}{% if page.download_url %},
+        "downloadUrl": {{ page.download_url | jsonify }}{% endif %}{% if page.keywords %},
+        "keywords": {{ page.keywords | jsonify }}{% endif %}
+      }{% endif %}
     ]
   }
   </script>
