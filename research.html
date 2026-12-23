@@ -81,7 +81,14 @@ nav_color: w3-yellow
           <p class="entry-comment">{{ item.comment }}</p>
         {% endif %}
         {% if item.link %}
-          <p><a href="{{ item.link.url }}" rel="noopener">{{ item.link.label }}</a></p>
+          <p>
+            <a href="{{ item.link.url }}" rel="noopener">{{ item.link.label }}</a>
+            {% if item.extra_links %}
+              {% for extra in item.extra_links %}
+                · <a href="{{ extra.url }}" rel="noopener">{{ extra.label }}</a>
+              {% endfor %}
+            {% endif %}
+          </p>
         {% endif %}
       </div>
     </article>
@@ -130,7 +137,14 @@ nav_color: w3-yellow
           <p class="entry-comment">{{ item.comment }}</p>
         {% endif %}
         {% if item.link %}
-          <p><a href="{{ item.link.url }}" rel="noopener">{{ item.link.label }}</a></p>
+          <p>
+            <a href="{{ item.link.url }}" rel="noopener">{{ item.link.label }}</a>
+            {% if item.extra_links %}
+              {% for extra in item.extra_links %}
+                · <a href="{{ extra.url }}" rel="noopener">{{ extra.label }}</a>
+              {% endfor %}
+            {% endif %}
+          </p>
         {% endif %}
       </div>
     </article>

@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:03.250 --> 00:00:10.714
+LunarStitch is a browser-based studio linking 2D patternmaking, 3D cloth simulation, and physical fabrication.
+
+2
+00:00:11.134 --> 00:00:19.582
+Every project compiles from a single parametric model, letting flat 2D pieces fold into physical 3D soft structures in real time.
+
+3
+00:00:20.332 --> 00:00:28.204
+For apparel, flat 2D panels stitch closed around the dress form, and in Live mode you can tug the cloth directly to check its drape.
+
+4
+00:00:28.624 --> 00:00:35.680
+Dress form measurements can be customized while keeping the 2D pattern fixed, revealing fabric strain on the 3D Fit Map.
+
+5
+00:00:36.100 --> 00:00:42.364
+Materials and colors can also be swapped on individual pieces without affecting neighboring panels.
+
+6
+00:00:43.114 --> 00:00:49.930
+In the unified 2D Draft sheet, all pattern pieces sit together with seam allowances, darts, and construction marks.
+
+7
+00:00:50.350 --> 00:00:56.398
+Dragging a Bezier handle or anchor point updates Walk Seam checks and the 3D garment together.
+
+8
+00:00:57.148 --> 00:01:03.820
+Through plugins, LunarStitch also supports 3D surface ornaments and custom STL parts with physical weight.
+
+9
+00:01:04.240 --> 00:01:11.080
+The same architecture extends to structured leather bags with accordion gussets, zippers, and saddle stitching.
+
+10
+00:01:11.830 --> 00:01:18.886
+For paperless cutting, the dockable Projector panel sits beside Draft and calibrates to any cutting mat or desk surface.
+
+11
+00:01:19.306 --> 00:01:26.794
+Individual pieces can be isolated, panned across compact mats, and nested around marked material flaws.
+
+12
+00:01:27.214 --> 00:01:34.846
+On a second display, the projector window projects 1:1 pattern outlines, darts, and live Draft edits directly onto the cutting table.
+
+13
+00:01:35.596 --> 00:01:43.468
+LunarStitch connects to a tool-driven LLM agent harness, letting you start from a blank canvas with a hand-drawn sketch or SVG.
+
+14
+00:01:43.888 --> 00:01:53.728
+From a rough paper drawing, the assistant generates the full 2D pattern and 3D trousers with a patch pocket, and a follow-up request shortens them into relaxed shorts.
+
+15
+00:01:54.148 --> 00:02:01.396
+Finished patterns and project files export directly from the browser in standard 1:1 formats for printing or CAD.

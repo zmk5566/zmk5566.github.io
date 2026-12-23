@@ -168,14 +168,30 @@
   comment: ""
 
 - year: "2026"
+  id: "lunarstitch"
   title: "LunarStitch"
   category: project
-  summary: "LunarStitch is a community-oriented prototyping system for fabrication-linked soft-structure and leather authoring with interactive XPBD preview (SIGGRAPH Asia 2026 Posters)."
+  summary: "LunarStitch is an open-source, fabrication-linked 2D/3D soft-structure authoring studio for apparel, pet wear, and leathercraft—combining unified 2D Bézier drafting with live Walk Seam matching, real-time 3D cloth and folded-leather simulation, paperless 1:1 cutting-table projection, and an optional LLM agent harness (SIGGRAPH Asia 2026 Posters)."
   tags:
     - HCI
+  media_layout: split
+  images:
+    - src: /res/lunarstitch/patchwork-trousers-mirror.webp
+      alt: "LunarStitch v2 unified 2D drafting sheet with cross-panel mirror editing and live 3D draped wide-leg trousers"
+    - src: /res/lunarstitch/projector-output.webp
+      alt: "LunarStitch 1:1 cutting-table projector output with keystone calibration and leather scar avoidance"
+  related_publications:
+    - year: "2026"
+      title: "LunarStitch: A Community-Oriented Prototyping System for Fabrication-Linked Soft-Structure Authoring (SIGGRAPH Asia 2026 Posters)"
+      url: "https://doi.org/10.1145/3829333.3847909"
   link:
-    label: "Project page"
+    label: "Project page & gallery"
     url: "/projects/lunarstitch/"
+  extra_links:
+    - label: "GitHub Repository"
+      url: "https://github.com/zmk5566/LunarStitch"
+    - label: "Demo Video (2:06 HD)"
+      url: "/projects/lunarstitch/#demo-video"
   comment: ""
 
 - year: "2023"
