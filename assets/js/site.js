@@ -1,4 +1,27 @@
 (function () {
+  // Collapsible mobile navigation menu bar (<= 760px)
+  const nav = document.querySelector(".site-nav");
+  const menuToggle = document.querySelector(".nav-menu-toggle");
+  if (nav && menuToggle) {
+    const setOpen = (open) => {
+      nav.classList.toggle("is-open", open);
+      menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      menuToggle.textContent = open ? "✕ Close" : "☰ Menu";
+    };
+    menuToggle.addEventListener("click", () => {
+      setOpen(!nav.classList.contains("is-open"));
+    });
+    nav.querySelectorAll(".site-nav-panel a").forEach((link) => {
+      link.addEventListener("click", () => setOpen(false));
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && nav.classList.contains("is-open")) {
+        setOpen(false);
+        menuToggle.focus();
+      }
+    });
+  }
+
   const body = document.body;
   if (!body || body.dataset.randomNonsense !== "true") return;
 

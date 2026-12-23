@@ -153,6 +153,18 @@ body[data-random-nonsense] .site-nav {
   text-decoration: none;
 }
 
+.site-nav-bar {
+  display: block;
+}
+
+.nav-menu-toggle {
+  display: none;
+}
+
+.site-nav-panel {
+  display: block;
+}
+
 .nav-kicker {
   margin: 0.5rem 0 1.25rem;
   font-family: "Times New Roman", Times, serif;
@@ -238,6 +250,15 @@ body[data-random-nonsense] .home-intro {
   font-family: "Times New Roman", Times, serif;
   font-size: 1.25rem;
   font-weight: 700;
+}
+
+.page-header.w3-indigo .eyebrow,
+.page-header.w3-blue .eyebrow,
+.page-header.w3-teal .eyebrow,
+.page-header.w3-green .eyebrow,
+.page-header.w3-purple .eyebrow {
+  color: inherit;
+  opacity: 0.88;
 }
 
 .quick-links {
@@ -1120,14 +1141,70 @@ summary {
   }
 
   .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
     border-bottom: 3px solid var(--line);
     border-right: 0;
+    padding: 0.65rem 1rem;
+  }
+
+  .site-nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .site-nav .brand {
+    font-size: 1.2rem;
+  }
+
+  .nav-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--paper);
+    color: var(--ink);
+    border: 2px solid var(--line);
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0.35rem 0.65rem;
+    line-height: 1.1;
+  }
+
+  .site-nav-panel {
+    display: none;
+    margin-top: 0.7rem;
+    padding-top: 0.7rem;
+    border-top: 2px solid var(--line);
+  }
+
+  .site-nav.is-open .site-nav-panel {
+    display: block;
+  }
+
+  .site-nav .nav-kicker {
+    margin: 0 0 0.7rem;
+    font-size: 0.92rem;
   }
 
   .site-nav ul {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    gap: 0.45rem;
     list-style: none;
+    padding-left: 0;
+  }
+
+  .site-nav ul a {
+    display: block;
+    padding: 0.35rem 0.5rem;
+    border: 2px solid transparent;
+  }
+
+  .site-nav ul a[aria-current="page"] {
+    border-color: var(--line);
   }
 
   .about-photo {
