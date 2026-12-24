@@ -8,6 +8,9 @@
   link:
     label: "DOI"
     url: "https://doi.org/10.1145/3776574.3831136"
+  extra_links:
+    - label: "Project page"
+      url: "/projects/hanvibe/"
   comment: ""
 
 - year: "2026"
@@ -19,6 +22,12 @@
     - HCI
     - NIME
     - MUSIC
+  link:
+    label: "Project page"
+    url: "/projects/qianji/"
+  extra_links:
+    - label: "Interactive site"
+      url: "https://zmk5566.github.io/qianji/"
   comment: ""
 
 - year: "2026"
@@ -127,19 +136,33 @@
   link:
     label: "Google Scholar"
     url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gLL_wO4AAAAJ&citation_for_view=gLL_wO4AAAAJ:UeHWp8X0CEIC"
+  extra_links:
+    - label: "Project page"
+      url: "/projects/pharosphones/"
   comment: ""
 
 - year: "2026"
   id: "shallowgroove"
   title: "ShallowGroove"
   category: project
-  summary: "ShallowGroove is an LLM-enabled, Faust-powered Digital Audio Workstation (DAW) for macOS and Windows built around the idea that everything is a plugin—including the DAW itself—with piano roll, session/arrangement views, MCP and headless CLI control, and HexBlocks hardware integration."
+  summary: "ShallowGroove is an LLM-enabled, Faust-powered Digital Audio Workstation (DAW) for macOS and Windows built around the idea that everything is a plugin—including the DAW itself—with piano roll, session/arrangement views, live DSP inspection, MCP and headless CLI control, and HexBlocks hardware integration."
   tags:
     - HCI
     - MUSIC
+  media_layout: split
+  images:
+    - src: /res/shallowgroove/arrangement.png
+      alt: "ShallowGroove DAW Arrangement view with mixer, Faust DSP device chain, and piano roll"
+    - src: /res/shallowgroove/inspect.png
+      alt: "ShallowGroove live Faust DSP editor with real-time waveform, spectrum, and spectrogram plots"
   link:
     label: "Project page & downloads"
     url: "/shallowgroove/"
+  extra_links:
+    - label: "GitHub Repository"
+      url: "https://github.com/zmk5566/shallowgroove"
+    - label: "Powered by Faust"
+      url: "https://faust.grame.fr/community/powered-by-faust/#shallowgroove"
   comment: ""
 
 - year: "2026"
@@ -156,15 +179,82 @@
   comment: ""
 
 - year: "2026"
+  id: "cyhulu"
   title: "CyHulu (赛葫芦)"
   category: project
-  summary: "CyHulu (赛葫芦 / Sai-Hulu) is a reconfigurable electronic Hulusi with capacitive sensing, breath input, ESP32 Wi-Fi/OSC, and an embodied digital companion for live performance (SIGGRAPH Asia 2026 Real-Time Live!)."
+  summary: "CyHulu (赛葫芦 / Sai-Hulu) is a reconfigurable electronic Hulusi with three interchangeable stopper configurations, capacitive sensing, breath input, ESP32 local Wi-Fi streaming, and Alan, a 3D embodied digital companion for live performance (SIGGRAPH Asia 2026 Real-Time Live!)."
   tags:
     - HCI
     - MUSIC
+  media_layout: split
+  images:
+    - src: /res/cyhulu/live-fingering.jpg
+      alt: "Performer playing CyHulu with real-time capacitive fingering visualization"
+    - src: /res/cyhulu/duet-companion.jpg
+      alt: "Performer playing an acoustic CyHulu duet alongside Alan, the 3D embodied digital companion"
+  related_publications:
+    - year: "2026"
+      title: "CyHulu: Reconfigurable Hulusi and an Embodied Digital Companion for Live Performance (SIGGRAPH Asia 2026 Real-Time Live!)"
+      url: "https://doi.org/10.1145/3829334.3850166"
+  link:
+    label: "Project page & gallery"
+    url: "/projects/cyhulu/"
+  extra_links:
+    - label: "GitHub Repository"
+      url: "https://github.com/zmk5566/Ruyi-Instrument"
+  comment: ""
+
+- year: "2026"
+  id: "qianji"
+  title: "Qianji (千机) · 弦语千机"
+  category: project
+  summary: "Qianji is a resilient stateless web framework for orchestrating hundreds of audience smartphones into a synchronized luminous and acoustic field—premiered in the Guqin concert work The Discourse of an Instrument, and a Thousand Machines (弦语千机) with 421 live audience phones (NIME 2026)."
+  tags:
+    - HCI
+    - NIME
+    - MUSIC
+  media_layout: split
+  images:
+    - src: /res/qianji-guqin-stage-teaser.jpg
+      alt: "Guqin performer on stage during The Discourse of an Instrument, and a Thousand Machines powered by Qianji"
+    - src: /res/qianji-teaser.jpg
+      alt: "Audience members holding glowing smartphones running Qianji Web Audio clients in the concert hall"
+  related_publications:
+    - year: "2026"
+      title: 'Qianji: A Resilient Framework for Orchestrating "A Thousand Machines" in Distributed Performance (NIME 2026)'
+      url: "/projects/qianji/"
   link:
     label: "Project page"
-    url: "/projects/cyhulu/"
+    url: "/projects/qianji/"
+  extra_links:
+    - label: "Interactive site"
+      url: "https://zmk5566.github.io/qianji/"
+    - label: "Random Works Memory"
+      url: "/works.html"
+  comment: ""
+
+- year: "2026"
+  id: "hanvibe"
+  title: "Han-Vibe (喊vibe)"
+  category: project
+  summary: "Han-Vibe is a terminal-based multimodal live electronic music performance system inspired by Chinese hanmai (喊麦), unifying tactile parameter control (TuneTouch), hot-reloadable Faust DSP editing (LiveForge), LLM-mediated typed intent (VibeLink-Text), offline voice triggers (VibeLink-Voice), and PulseHub community sharing (ACM ICMI '26)."
+  tags:
+    - HCI
+    - MUSIC
+  images:
+    - src: /res/hanvibe/architecture.png
+      alt: "Han-Vibe multimodal live performance architecture (TuneTouch, LiveForge, VibeLink-Voice, VibeLink-Text, PulseHub)"
+      wide: true
+  related_publications:
+    - year: "2026"
+      title: "Han-Vibe: Culturally-Situated Multimodal Interaction for AI-Mediated Live Music Performance (ICMI '26)"
+      url: "https://doi.org/10.1145/3776574.3831136"
+  link:
+    label: "Project page"
+    url: "/projects/hanvibe/"
+  extra_links:
+    - label: "ACM DOI"
+      url: "https://doi.org/10.1145/3776574.3831136"
   comment: ""
 
 - year: "2026"
@@ -192,6 +282,30 @@
       url: "https://github.com/zmk5566/LunarStitch"
     - label: "Demo Video (2:06 HD)"
       url: "/projects/lunarstitch/#demo-video"
+  comment: ""
+
+- year: "2024"
+  id: "pharosphones"
+  title: "Pharosphones"
+  category: project
+  summary: "Pharosphones is a cybernetic live performance ecosystem for a 270-degree concert hall (NIME 2024), combining music conduction with real-time fisheye computer vision tracking of 200+ audience mobile phone flashlights driving a Max/MSP granular synthesizer."
+  tags:
+    - HCI
+    - NIME
+    - MUSIC
+  media_layout: split
+  images:
+    - src: /res/pharosphones/live-performance.png
+      alt: "Live performance of Pharosphones with 200+ audience members raising mobile phone lights in a 270-degree concert hall"
+    - src: /res/pharosphones/system-overview.png
+      alt: "Pharosphones cybernetic feedback loop overview connecting audiences, fisheye camera, Max/MSP, conductor, and system designer"
+  related_publications:
+    - year: "2024"
+      title: "Pharosphones: interactive audience participation using light (NIME 2024)"
+      url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gLL_wO4AAAAJ&citation_for_view=gLL_wO4AAAAJ:UeHWp8X0CEIC"
+  link:
+    label: "Project page"
+    url: "/projects/pharosphones/"
   comment: ""
 
 - year: "2023"

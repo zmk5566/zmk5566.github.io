@@ -1,14 +1,14 @@
 - year: "2026"
-  title: "The Discourse of an Instrument, and a Thousand Machines 弦语千机"
-  summary: "A Guqin performance powered by Qianji, turning audience smartphones into a distributed luminous and acoustic field. The largest live array reached 421 audience phones, which is honestly a lot of tiny machines behaving together."
+  title: "The Discourse of an Instrument, and a Thousand Machines 弦语千机 (Qianji)"
+  summary: "A Guqin performance powered by Qianji (NIME 2026), turning audience smartphones into a distributed luminous and acoustic field. The largest live array reached 421 audience phones, which is honestly a lot of tiny machines behaving together."
   media_layout: inline-left
   images:
     - src: /res/qianji-guqin-stage-teaser.jpg
       alt: "Guqin performer on stage during The Discourse of an Instrument, and a Thousand Machines"
       square: true
   link:
-    label: "Project page"
-    url: "https://zmk5566.github.io/qianji/"
+    label: "Unified project page (Qianji · 弦语千机)"
+    url: "/projects/qianji/"
 
 - year: "2022"
   title: "Random Walk Memory"
