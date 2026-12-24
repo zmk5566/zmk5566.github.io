@@ -1,4 +1,23 @@
 - year: "2026"
+  title: "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs"
+  authors: "Z Ma"
+  venue: "arXiv preprint arXiv:2612.38842"
+  tags:
+    - MUSIC
+    - HCI
+  link:
+    label: "arXiv"
+    url: "https://arxiv.org/abs/2612.38842"
+  extra_links:
+    - label: "Live Demo (24 WASM Plugins)"
+      url: "/InvDSP/"
+    - label: "Project page"
+      url: "/projects/invdsp/"
+    - label: "GitHub"
+      url: "https://github.com/zmk5566/InvDSP"
+  comment: ""
+
+- year: "2026"
   title: "Han-Vibe: Culturally-Situated Multimodal Interaction for AI-Mediated Live Music Performance"
   authors: "Z Ma"
   venue: "Proceedings of the 2026 International Conference on Multimodal Interaction (ICMI '26), Napoli, Italy"
@@ -139,6 +158,36 @@
   extra_links:
     - label: "Project page"
       url: "/projects/pharosphones/"
+  comment: ""
+
+- year: "2026"
+  id: "invdsp"
+  title: "InvDSP — From Audio to Editable Code"
+  category: project
+  summary: "InvDSP is a training-free bi-level neuro-symbolic framework that reverse-engineers unknown black-box audio effects and polyphonic synthesizers from paired dry/wet recordings into standalone, real-time, human-editable Faust DSP code (RTF 0.047, 21× real-time), with 24 live in-browser WebAssembly plugins."
+  tags:
+    - MUSIC
+    - HCI
+  media_layout: split
+  images:
+    - src: /res/invdsp/framework.png
+      alt: "InvDSP bi-level neuro-symbolic audio-to-DSP framework diagram"
+    - src: /res/invdsp/results.png
+      alt: "InvAFx-12 per-family unoptimized Log-Mel L1 benchmark breakdown"
+  related_publications:
+    - year: "2026"
+      title: "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs (arXiv:2612.38842)"
+      url: "https://arxiv.org/abs/2612.38842"
+  link:
+    label: "Live Interactive Demo (24 WASM)"
+    url: "/InvDSP/"
+  extra_links:
+    - label: "Project page"
+      url: "/projects/invdsp/"
+    - label: "Paper PDF"
+      url: "/InvDSP/paper.pdf"
+    - label: "GitHub Repository"
+      url: "https://github.com/zmk5566/InvDSP"
   comment: ""
 
 - year: "2026"
