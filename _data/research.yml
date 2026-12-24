@@ -168,12 +168,10 @@
   tags:
     - MUSIC
     - HCI
-  media_layout: split
   images:
     - src: /res/invdsp/framework.png
       alt: "InvDSP bi-level neuro-symbolic audio-to-DSP framework diagram"
-    - src: /res/invdsp/results.png
-      alt: "InvAFx-12 per-family unoptimized Log-Mel L1 benchmark breakdown"
+      wide: true
   related_publications:
     - year: "2026"
       title: "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs (arXiv:2612.38842)"
