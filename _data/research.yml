@@ -260,12 +260,10 @@
     - HCI
     - NIME
     - MUSIC
-  media_layout: split
   images:
-    - src: /res/qianji-guqin-stage-teaser.jpg
-      alt: "Guqin performer on stage during The Discourse of an Instrument, and a Thousand Machines powered by Qianji"
-    - src: /res/qianji-teaser.jpg
-      alt: "Audience members holding glowing smartphones running Qianji Web Audio clients in the concert hall"
+    - src: /res/qianji/architecture.png
+      alt: "Qianji system architecture diagram showing video envelope, seat map, stateless VPS, SSE cues, and Web Audio clients"
+      wide: true
   related_publications:
     - year: "2026"
       title: 'Qianji: A Resilient Framework for Orchestrating "A Thousand Machines" in Distributed Performance (NIME 2026)'
